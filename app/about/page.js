@@ -11,7 +11,7 @@ const team = [
   {
     name: "Matrika Chaulagain",
     role: "Managing Director (MD)",
-    bio: "Over 20 years of leadership and hands-on experience in civil engineering and large-scale construction.",
+    bio: "Over 20 years of leadership and hands-on experience on large-scale construction.",
     image: "/images/team/Matrika-Chaulagain.png",
   },
   {
